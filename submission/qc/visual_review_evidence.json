@@ -2,7 +2,7 @@
   "reviewer": "E - Trương Tuấn Vũ - 2A202603078",
   "cvat_connected": false,
   "video_sampling": "160 frames at step 3, plus every frame 464..479",
-  "scope": "Review of seven flags only, not full dataset accuracy. Preserve original independent overlap. No CVAT write.",
+  "scope": "Intermediate review of seven flags only, not full dataset accuracy. Preserve original independent overlap. No CVAT write in this intermediate step. Final status is recorded in content_review_evidence.json and cvat_final_validation.json.",
   "changes": [
     {
       "source": "exports\\repaired_local\\after\\day21-g01-landmark-g01-c1.zip",
@@ -511,8 +511,7 @@
       "changes": []
     }
   ],
-  "pending": [
-    "Sửa lỗi mouth c3 được ghi trong content_review_findings.csv và kiểm lại trước nghiệm thu."
-  ],
+  "pending": [],
+  "completion_reference": "content_review_findings.csv; content_review_evidence.json latest_local_fix; cvat_final_validation.json: c3 mouth fix recorded complete after CVAT round-trip.",
   "group_confirmation": "Nhóm xác nhận mọi quyết định trong chat; review nội dung bổ sung tại qc/content_review_evidence.json."
 }

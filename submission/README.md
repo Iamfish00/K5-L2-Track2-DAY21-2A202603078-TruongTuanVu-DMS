@@ -4,7 +4,7 @@ Trạng thái QC: **Release trên mẫu kiểm tra**. Đã sửa mouth=occluded 
 
 ## Môi trường
 
-Python 3.12.10; CVAT local **2.81.0**; dms_lab **1.1.0**; guideline **dms-lab-v1.1**; FFmpeg/ffprobe 9.1. Toolkit cảnh báo CVAT đã thử trên 2.75, vì vậy cả 8 ZIP sau sửa đã được nhập/xuất lại và đối chiếu nhãn. Test: 84 passed, 1 skipped; offline rehearsal PASS (fixture, không phải accuracy nhóm).
+Python 3.12.10; CVAT local **2.81.0** theo hồ sơ round-trip; dms_lab **1.1.0**; guideline **dms-lab-v1.1**; FFmpeg/ffprobe 9.1 theo hồ sơ môi trường. Toolkit cảnh báo CVAT đã thử trên 2.75, vì vậy cả 8 ZIP sau sửa đã được nhập/xuất lại và đối chiếu nhãn theo hồ sơ nhóm. Kiểm tra lại tại checkout này với `PYTHONUTF8=1`: 78 passed, 7 skipped; offline rehearsal PASS (fixture, không phải accuracy nhóm). Không xác minh lại server CVAT trong lần chốt hồ sơ.
 
 ## Phân công và đóng góp
 
@@ -37,3 +37,7 @@ Chạy từ gốc repo, dùng Python của .venv. Nếu đã có thư mục đ�
 - `exports/overlap_assisted/`: bản sửa cấu trúc và tính nhất quán, đã qua CVAT; dùng cho `qc/agreement_cvat_final.json`. Không gọi kết quả này là đồng thuận độc lập ban đầu.
 - `qc/agreement_before.json`: cả nhãn chính và overlap lúc đầu; giữ để truy vết.
 - `qc/review_log.csv`: 19 cờ ban đầu, quyết định và nguồn bằng chứng. Phạm vi lấy mẫu và xác nhận nhóm được ghi trong qc/content_review_evidence.json.
+
+## Kiểm tra tính toàn vẹn
+
+`file_hashes.json` ghi SHA-256 của từng file trong submission, trừ chính file checksum. File văn bản dùng xuống dòng LF theo .gitattributes; ZIP giữ nguyên byte. Bản sau phân xử là tài liệu truy vết bổ sung, không phải yêu cầu bắt buộc hoặc phép đo độc lập thay thế bản overlap gốc.

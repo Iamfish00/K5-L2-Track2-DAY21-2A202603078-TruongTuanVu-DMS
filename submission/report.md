@@ -31,7 +31,7 @@ Không cộng mẫu số frame/điểm/event. Mẫu event gồm 5 ứng viên tr
 
 ## Phát hiện nội dung và ca khó
 
-**C3 — khẩu trang:** frame mẫu 70, 71, 72, 96 và 99 có khẩu trang che kín miệng, nhưng nhãn `mouth=unknown`. Guideline 4.1 quy định khẩu trang kín là `occluded`. Năm lỗi này thuộc cùng một nguyên nhân; tính một lỗi cho mỗi frame mẫu, không nhân thêm theo số trường. Cần kiểm tra đoạn 70–99 và sửa `mouth=occluded`, giữ `yawn_event=unknown` và lý do `occlusion`. Task local: 40. Lỗi đã được sửa trong ZIP after local: mouth=occluded trên đủ 30 frame 70–99, giữ yawn_event=unknown và review_reason=occlusion. Đã xem thêm từng frame cả đoạn để xác nhận khẩu trang; thay đổi cuối đã qua round-trip task 40 và khớp đủ 480 frame trong ZIP xuất lại.
+**C3 — khẩu trang:** frame mẫu 70, 71, 72, 96 và 99 có khẩu trang che kín miệng, nhưng nhãn `mouth=unknown`. Guideline 4.1 quy định khẩu trang kín là `occluded`. Năm lỗi này thuộc cùng một nguyên nhân; tính một lỗi cho mỗi frame mẫu, không nhân thêm theo số trường. Theo hồ sơ review, đoạn 70–99 đã được kiểm tra và sửa `mouth=occluded`, giữ `yawn_event=unknown` và lý do `occlusion`. Task local: 40. Lỗi đã được sửa trên đủ 30 frame 70–99. Hồ sơ ghi nhận đã xem từng frame cả đoạn để xác nhận khẩu trang; thay đổi cuối đã qua round-trip task 40 và khớp đủ 480 frame trong ZIP xuất lại.
 
 **C1 — gaze:** đầu hướng trước chưa đủ xác định chắc chắn đích nhìn; giữ unknown, ambiguous_target và can_review trên hai đoạn đã phân xử. Bản độc lập road giữ nguyên để phản ánh bất đồng thực tế.
 

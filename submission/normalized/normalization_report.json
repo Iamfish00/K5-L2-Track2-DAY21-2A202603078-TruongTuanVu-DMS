@@ -98,16 +98,16 @@
   ],
   "tool": "dms_lab 1.1.0",
   "guideline_version": "dms-lab-v1.1",
-  "config": "D:\\AIThucchien\\K5-L2-Track2-DAY21-2A202603078-TruongTuanVu-DMS\\config\\lab.yaml",
+  "config": "C:\\Users\\Penguin\\Downloads\\AIA\\K5-L2-Track2-DAY21-2A202603078-TruongTuanVu-DMS\\config\\lab.yaml",
   "schema_sha256": {
-    "taxonomy": "8479d7c145e683ff9c68848854a6c9dd02a03fb5d264261198bdc99b91d89ae4",
-    "skeleton": "30bd53afe26e0d5a561c78eadfc644ae2260d55d114206274db8500d66629d52"
+    "taxonomy": "fc5e00b931a45aa2199c5e158bd8734f415e50337c225bab0ca303db5dc906aa",
+    "skeleton": "2432717682291199c4ccca8267427db2965f23f8a93298f582e71913e861c40f"
   },
-  "manifest_dir": "D:\\AIThucchien\\K5-L2-Track2-DAY21-2A202603078-TruongTuanVu-DMS\\data\\manifests",
+  "manifest_dir": "submission\\manifest",
   "manifest_sha256": {
-    "clips.csv": "68483fe04394573ff2a9e460780261712337c4229d5a1d4c944f45c561cafa82",
-    "frame_map.csv": "a1c77d88b1a18756b0e7b5af09d2509c5603f18538ab2ee82462085ff30a322b",
-    "assignments.csv": "ae05ae668367e29649ad0f831d7d38b9c590f49cec78f3f71677e6dde2ff2cba"
+    "clips.csv": "06f0ff344a2cd7d6b00c37f5d6e206d96b987b5b96fcc7b2d4d3e978685154ac",
+    "frame_map.csv": "150b4d7cc5fe946aefee72fec9658e745d6e1f26c196cd2a954ea579372a43a1",
+    "assignments.csv": ""
   },
   "inputs": [
     {

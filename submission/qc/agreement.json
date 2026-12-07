@@ -1,6 +1,6 @@
 {
-  "reference": "work/cvat_final_v2/after",
-  "prediction": "work/overlap",
+  "reference": "work\\finalize_20261207T150506Z\\after",
+  "prediction": "work\\finalize_20261207T150506Z\\overlap",
   "intersect": true,
   "note": "If the reference is another annotator (not adjudicated gold) this is AGREEMENT, not accuracy.",
   "states": {
