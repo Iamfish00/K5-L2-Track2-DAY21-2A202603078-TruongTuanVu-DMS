@@ -1,0 +1,23 @@
+{
+  "status": "final_cvat_roundtrip_verified",
+  "main_zips": 6,
+  "original_overlap_zips": 2,
+  "revised_overlap_zips": 2,
+  "main_frames": 1440,
+  "main_landmark_points": 600,
+  "main_faces": 12,
+  "main_check": {
+    "blocker": 0,
+    "error": 0,
+    "review": 1
+  },
+  "partial_event_review": "c1 468–479, pending chạm cuối clip, không positive; đã xem từng frame và giải thích",
+  "mask_fix": "c3 70–99 mouth occluded; 30 frame verified visually; all480 labels match CVAT export",
+  "qc_decision": "Release on checked sample only",
+  "form_pass": 54,
+  "sample_video_frames": 205,
+  "all_images_reviewed": 12,
+  "gold_accuracy": "not_evaluated",
+  "cvat_final_export": "exports/cvat_final_v2/after",
+  "server_write_by_agent": false
+}

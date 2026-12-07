@@ -1,0 +1,43 @@
+layers:
+- name: A_state_frames_driver_id
+  sample_n: 1440
+  confirmed_errors: 0
+- name: A_landmark_points_ID_coverage
+  sample_n: 600
+  confirmed_errors: 0
+- name: B_events_state_consistency
+  sample_n: 5
+  confirmed_errors: 0
+- name: A_state_content_g01-c1
+  sample_n: 77
+  confirmed_errors: 0
+- name: A_state_content_g01-c2
+  sample_n: 69
+  confirmed_errors: 0
+- name: A_state_content_g01-c3
+  sample_n: 59
+  confirmed_errors: 0
+permission_ok: true
+reference_ok: true
+guideline_ok: true
+coverage_ok: true
+review_complete: true
+notes:
+- Đây là QC cấu trúc/tính nhất quán, không phải accuracy so gold.
+- A_state_frames chỉ đo driver_id đúng hợp đồng drv-g01 trên 1440 frame; không diễn
+  giải là 1440 trạng thái mắt sai.
+- A_landmark_points chỉ đo độ phủ ID trên 600 vị trí kỳ vọng; lỗi group/visibility
+  được ghi riêng, không cộng vào tỉ lệ này.
+- 'B_events: 5 ứng viên kiểm tra theo union trước/sau, loại partial cuối clip; đối
+  chiếu event với state và ngưỡng. Before sai 3 ứng viên: closed c1 18–33 bị bỏ sót,
+  yawn c1 331–359 và phone c2 267–295 dưới ngưỡng. Không khẳng định không còn event
+  bị bỏ sót so video.'
+- 'Đã review toàn bộ tiêu chí trên mẫu định trước: c1 77 frame, c2 69, c3 59; 12 ảnh.
+  Không coi là review đủ mọi frame.'
+- Lớp landmark định lượng vẫn chỉ là độ phủ ID, vị trí được kiểm trực quan không có
+  gold để tính accuracy.
+- Nhóm xác nhận quyết định và phân công review trong chat.
+- 'Đã xem bổ sung từng frame 70–99: đều có khẩu trang. Sửa mouth unknown -> occluded
+  trên 30 frame trong ZIP local; giữ yawn_event unknown và review_reason occlusion.'
+- Đã nhận ZIP state c3 (3) từ người dùng sau nhập/xuất task40; 480 frame khớp bản
+  sửa, đủ 30 frame mask occluded; frame100 closed. Bản after cuối đủ 6 ZIP từ CVAT.

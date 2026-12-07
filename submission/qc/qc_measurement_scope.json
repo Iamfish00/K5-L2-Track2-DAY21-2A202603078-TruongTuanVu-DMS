@@ -1,0 +1,25 @@
+{
+  "before": {
+    "driver_id_wrong_frames": 1440,
+    "missing_point_slots": 30,
+    "inconsistent_event_candidates": 3
+  },
+  "after": {
+    "driver_id_wrong_frames": 0,
+    "missing_point_slots": 0,
+    "inconsistent_event_candidates": 0
+  },
+  "denominators": {
+    "state_frames": 1440,
+    "point_slots": 600,
+    "event_candidates": 5
+  },
+  "notes": [
+    "Đây là QC cấu trúc/tính nhất quán, không phải accuracy so gold.",
+    "A_state_frames chỉ đo driver_id đúng hợp đồng drv-g01 trên 1440 frame; không diễn giải là 1440 trạng thái mắt sai.",
+    "A_landmark_points chỉ đo độ phủ ID trên 600 vị trí kỳ vọng; lỗi group/visibility được ghi riêng, không cộng vào tỉ lệ này.",
+    "B_events: 5 ứng viên kiểm tra theo union trước/sau, loại partial cuối clip; đối chiếu event với state và ngưỡng. Before sai 3 ứng viên: closed c1 18–33 bị bỏ sót, yawn c1 331–359 và phone c2 267–295 dưới ngưỡng. Không khẳng định không còn event bị bỏ sót so video."
+  ],
+  "final_status": "Release on defined sample after content review and verified CVAT mask fix",
+  "content_review_reference": "content_review_evidence.json"
+}

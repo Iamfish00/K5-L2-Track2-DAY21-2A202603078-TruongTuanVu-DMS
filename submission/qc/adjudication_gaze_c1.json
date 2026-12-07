@@ -1,0 +1,39 @@
+{
+  "case_id": "ADJ-G01-C1-GAZE-01",
+  "clip_id": "g01-c1",
+  "source_frame_ranges": [
+    [
+      0,
+      139
+    ],
+    [
+      148,
+      467
+    ]
+  ],
+  "disagreement": {
+    "main": "unknown",
+    "independent_overlap": "road"
+  },
+  "decision": {
+    "gaze": "unknown",
+    "review_reason": "ambiguous_target",
+    "can_review": true
+  },
+  "rationale": "Đầu hướng trước không đủ chứng minh mục tiêu nhìn là đường. Qua các frame được xem, không xác định chắc chắn đích nhìn; không suy đoán road khi thiếu bằng chứng, đặc biệt trong đoạn mắt nhắm.",
+  "evidence": {
+    "media": "data/prepared/g01-c1.mp4",
+    "media_sha256": "da5ccfe62c58e89c6abebb6a07c5fab8326bda1274168067c41369f9af9d3cb2",
+    "inspection": "160 frame lấy mẫu bước 3 từ 0 đến 477; xem riêng từng frame 464–479. Không khẳng định đã xem liên tục toàn bộ 480 frame.",
+    "local_sheets": "work/review_evidence/c1_000.jpg đến c1_420.jpg; c1_end.jpg"
+  },
+  "responsible_member": "E - Trương Tuấn Vũ - 2A202603078",
+  "approval_basis": "Nhóm xác nhận các quyết định trong chat.",
+  "status": "accepted_and_roundtrip_verified",
+  "annotation_file": "submission/exports/after/day21-g01-state-g01-c1.zip",
+  "preserve_independent_annotation": true,
+  "original_agreement": "qc/agreement.json",
+  "original_overlap_folder": "exports/overlap",
+  "cvat_synced": true,
+  "scope": "Chốt hai đoạn gaze được nêu; không phải nghiệm thu toàn bộ clip, không ghi CVAT."
+}
