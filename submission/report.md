@@ -56,4 +56,3 @@ Quyết định before **Rework (batch)**; lượt review trung gian **Rework (p
 
 Đã nhập ZIP state c3 mới vào task40, xuất annotations-only lại và đối chiếu đủ 480 frame không khác bản sửa. Như vậy vòng import/export cuối đã hoàn tất. Kết quả normalize/check sinh lại trực tiếp từ đúng 6 ZIP cuối trong bài nộp; còn 1 cảnh báo partial event đã có bằng chứng, không có error/blocker.
 
-Hà Thanh Tùng phụ trách thêm báo cáo: tổng hợp ca khó, số liệu trước/sau và hạn chế, bên cạnh gán độc lập c1-r2. Không có ảnh/video hay thông tin đăng nhập trong gói; không làm bonus.
