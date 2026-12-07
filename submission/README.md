@@ -8,7 +8,6 @@ Python 3.12.10; CVAT local **2.81.0**; dms_lab **1.1.0**; guideline **dms-lab-v1
 
 ## Phân công và đóng góp
 
-Bảng dưới ghi phân công do nhóm cung cấp; nhóm cần bảo đảm tương ứng người thực sự thực hiện. Nhóm đã xác nhận các quyết định và phân công review trong chat.
 
 | Thành viên | Mã học viên | Vai trò | Đóng góp theo phân công |
 |---|---|---|---|
@@ -38,5 +37,3 @@ Chạy từ gốc repo, dùng Python của .venv. Nếu đã có thư mục đ�
 - `exports/overlap_assisted/`: bản sửa cấu trúc và tính nhất quán, đã qua CVAT; dùng cho `qc/agreement_cvat_final.json`. Không gọi kết quả này là đồng thuận độc lập ban đầu.
 - `qc/agreement_before.json`: cả nhãn chính và overlap lúc đầu; giữ để truy vết.
 - `qc/review_log.csv`: 19 cờ ban đầu, quyết định và nguồn bằng chứng. Phạm vi lấy mẫu và xác nhận nhóm được ghi trong qc/content_review_evidence.json.
-
-Chỉ chứa nhãn và báo cáo; không có ảnh/video, token, mật khẩu hoặc gói đề. Liên kết CVAT trong report mang task/job ID của server nguồn hoặc local: dùng clip/frame/tên ảnh để truy vết, không mặc định link mở đúng trên máy khác.

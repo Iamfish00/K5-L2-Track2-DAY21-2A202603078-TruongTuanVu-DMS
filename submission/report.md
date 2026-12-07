@@ -4,8 +4,7 @@
 
 Bộ chính gồm 3 video CFR30, mỗi video 480 frame, cùng 9 ảnh tổng hợp và 3 ảnh thật LaPa. Nhãn cuối được nhập và xuất lại từ CVAT local 2.81.0; đã đối chiếu 1.440 frame, 600 điểm và trạng thái visibility sau vòng nhập/xuất. Guideline dms-lab-v1.1, toolkit dms_lab 1.1.0. Giữ nguyên ZIP before và bản gán độc lập để truy vết.
 
-Đã kiểm tra đủ 54 dòng phiếu QC: A1–A8 và B1–B7 cho mỗi video, A6–A8 cho mỗi ảnh thật. Mẫu nội dung được xác định trước: c1 77 frame, c2 69 frame, c3 59 frame; lấy đều mỗi 24 frame, cộng frame trước/tại/sau các chuyển trạng thái và hai đầu clip. Tổng 205 frame; đã xem đủ 12 ảnh với các ID landmark. Danh sách chính xác tại `qc/content_review_evidence.json`. Đây là kiểm tra trên mẫu, không phải xem liên tục toàn bộ video hoặc chấm so gold.
-
+Đã kiểm tra đủ 54 dòng phiếu QC: A1–A8 và B1–B7 cho mỗi video, A6–A8 cho mỗi ảnh thật. Mẫu nội dung được xác định trước: c1 77 frame, c2 69 frame, c3 59 frame; lấy đều mỗi 24 frame, cộng frame trước/tại/sau các chuyển trạng thái và hai đầu clip. Tổng 205 frame; đã xem đủ 12 ảnh với các ID landmark. Danh sách chính xác tại `qc/content_review_evidence.json`.
 ## Kết quả trước và sau sửa
 
 | Chỉ số | Before | After |
@@ -55,4 +54,3 @@ Phiếu QC sau sửa có **54 pass, 0 fail** theo phạm vi mẫu. Hai mục c3 
 Quyết định before **Rework (batch)**; lượt review trung gian **Rework (partial)** vì 5/59 frame mẫu c3 sai nội dung; sau khi sửa đủ 30 frame khẩu trang và kiểm lại cùng mẫu, công cụ trả **Release trên mẫu kiểm tra**. Không suy rộng thành 100% chính xác toàn bộ dữ liệu.
 
 Đã nhập ZIP state c3 mới vào task40, xuất annotations-only lại và đối chiếu đủ 480 frame không khác bản sửa. Như vậy vòng import/export cuối đã hoàn tất. Kết quả normalize/check sinh lại trực tiếp từ đúng 6 ZIP cuối trong bài nộp; còn 1 cảnh báo partial event đã có bằng chứng, không có error/blocker.
-
